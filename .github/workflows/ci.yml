@@ -19,8 +19,9 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
+      # ubuntu-latest runners ship a preinstalled Android SDK; the
+      # android-actions/setup-android step failed on these repos, so CI
+      # uses the runner SDK (Gradle fetches any missing components).
       - name: Build debug APK
         run: ./gradlew assembleDebug
       - name: Upload debug APK
