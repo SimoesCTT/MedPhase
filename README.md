@@ -1,5 +1,11 @@
 # MedPhase
 
+
+<!-- payhip-funnel -->
+> **▶ Get MedPhase ready to use:** [Buy on Payhip — instant download](https://payhip.com/b/nwQ4k?utm_source=github&utm_medium=readme&utm_campaign=MedPhase) · Support: amexsimoes@gmail.com
+> Prefer building from source? This repo has you covered — see the install/build docs below.
+<!-- /payhip-funnel -->
+
 A phase-domain processing tool for DICOM medical imaging data.
 
 ## Paper
